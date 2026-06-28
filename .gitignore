@@ -1,0 +1,27 @@
+# Секреты — НИКОГДА не коммитим
+.env
+auth0.settings
+
+# Окружение/кеши
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Локальные БД (рабочая память агента)
+*.db
+
+# Claude
+.claude/
+
+# day18
+.sim_state.json
+*.db
+*.db-wal
+*.db-shm
+
+# day19: сохранённые конфиги с секретами
+client_configs/
+
+# day20
+.day20_state.json
